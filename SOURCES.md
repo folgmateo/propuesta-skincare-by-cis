@@ -27,7 +27,10 @@ Nota de procedencia: los datos se tomaron del brief de la propuesta (`BRIEF.md`,
 | Paquete antiaging de 5 sesiones, Q2,250 (diagnóstico inicial, aparatología, drenaje linfático a nivel superior, masaje relajante de regalo) | Promoción publicada en Facebook el 17/11/2026 |
 | Rótulo de promociones: "confirma vigencia y condiciones por WhatsApp" | Decisión de la propuesta: las promociones pueden haber cambiado |
 | "Los resultados pueden variar según las características y necesidades de cada piel." | Aviso real del negocio |
-| Citas: "Tu comodidad es importante para nosotros.", "Esa atención cercana y personalizada forma parte de la experiencia en Skincare by CIS.", "Tu piel no necesita más filtros: necesita un cuidado diseñado para sus necesidades.", "Esta vez pon tu nombre en la agenda." | Publicaciones de Facebook, atribuidas "De sus publicaciones en Facebook" |
+| Citas: "Tu comodidad es importante para nosotros." (hero), "Tu piel no necesita más filtros: necesita un cuidado diseñado para sus necesidades." (frase destacada), "Esa atención cercana y personalizada forma parte de la experiencia en Skincare by CIS." y "Esta vez pon tu nombre en la agenda." (fundadora) | Publicaciones de Facebook, atribuidas "De sus publicaciones en Facebook" |
+| Sello "Certificada en Italia por la marca Ten Science" | Publicaciones de Facebook / directorio (mismo dato que la fundadora) |
+| Paquetes: las listas de lo que incluye son las mismas frases de la sección de promociones; no se añadió ningún "más popular" ni beneficio nuevo | Promoción publicada en Facebook el 17/11/2026 |
+| Galería horizontal y anillo: cuatro grupos de servicios y seis recuadros de ejemplo | Mismos servicios de la lista de arriba; los recuadros son "Foto de ejemplo" |
 | Dirección: Diagonal 6 13-08, Zona 10, Ciudad de Guatemala | Directorio + Facebook; corroborada por el listado de Google Maps |
 | Teléfono / WhatsApp +502 5606-5699 (`wa.me/50256065699`, `tel:+50256065699`) | Directorio y Facebook |
 | Facebook: https://www.facebook.com/SkinCarebyCis | Facebook |
@@ -46,7 +49,7 @@ Nota de procedencia: los datos se tomaron del brief de la propuesta (`BRIEF.md`,
 ## Nota sobre las imágenes
 
 - **Real:** el logo (`logo.webp` y su versión `logo-560.webp`) y el recorte de la marca (`marca.webp`), usado como elemento decorativo en el hero y en el anillo, con `alt=""`.
-- **Ejemplo:** todo lo demás. Cada espacio de foto es un recuadro con el texto visible "Foto de ejemplo" (hero, anillo, paquetes, fundadora y galería). Las figuras de línea del hero son SVG propios, no fotografías.
+- **Ejemplo:** todo lo demás. Cada espacio de foto es un recuadro con el texto visible "Foto de ejemplo" (hero, anillo, paquetes, fundadora y galería). Los recuadros son un componente común: degradado crema→rosa suave, borde punteado, trazo de línea del logo (SVG propio en `<symbol>`) y etiqueta centrada. Las figuras de línea del hero, el anillo y la frase son SVG propios, no fotografías.
 - Ninguna imagen de `muestra-skincare-by-cis/assets/*.webp` ni de Pexels.
 
 ## Mapa
