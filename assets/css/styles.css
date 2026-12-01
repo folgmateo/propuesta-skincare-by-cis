@@ -27,7 +27,7 @@
 }
 
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:120px;font-variant-numeric:lining-nums}
+html{overflow-x:clip;-webkit-text-size-adjust:100%;scroll-padding-top:120px;font-variant-numeric:lining-nums}
 body{margin:0;background:var(--cream);color:var(--vino);font-family:var(--sans);font-size:1.075rem;line-height:1.62;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 @media (min-width:900px){body{font-size:1.1rem}}
 img,svg{display:block;max-width:100%;height:auto}
@@ -358,3 +358,5 @@ html.lenis,html.lenis body{height:auto}
   html.fx [data-reveal]{opacity:1}
   .frase-text .sw{opacity:1 !important}
 }
+
+main{overflow-x:clip}

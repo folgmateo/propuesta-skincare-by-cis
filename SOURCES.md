@@ -2,7 +2,7 @@
 
 Propuesta de sitio web para Skin Care by Cis (zona 10, Ciudad de Guatemala). Todo el texto sale de las publicaciones y el directorio públicos del negocio, o de la dirección corroborada por dos fuentes. No hay datos inventados: no hay precios, horarios, reseñas, cifras, años de experiencia ni testimonios fuera de lo listado abajo.
 
-Nota de procedencia: los datos se tomaron del brief de la propuesta (`BRIEF.md`, fechado 2026-12-01), que recoge las fuentes. Las URLs de abajo no se volvieron a abrir durante la construcción de esta propuesta; conviene revalidar las publicaciones antes de publicar.
+Nota de procedencia: el 2026-12-01 se abrió el espejo del directorio (salons10) con las publicaciones de Facebook del negocio y se verificaron en él los servicios, el texto de la primera cita, las tres promociones con sus precios (publicación del 17/11/2026), la dirección y el teléfono; la dirección se cruzó con un listado de Google Maps. Facebook directamente pide inicio de sesión, por eso se usó el espejo. Los precios son de promociones publicadas y pueden haber cambiado: el sitio pide confirmar por WhatsApp.
 
 ## Fuentes
 
